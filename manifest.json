@@ -1,27 +1,19 @@
 {
   "id": "./",
-  "name": "MAHADEV AI TRADER V58",
+  "name": "MAHADEV AI TRADER",
   "short_name": "MAHADEV AI",
-  "description": "Live Forex analysis dashboard - LIVE FOREX ONLY",
-  "lang": "hi",
-  "start_url": "./",
+  "description": "Live Forex candle analysis dashboard",
+  "lang": "hi-IN",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "portrait-primary",
   "background_color": "#050b18",
   "theme_color": "#050b18",
+  "categories": ["finance", "utilities"],
   "icons": [
-    {
-      "src": "./icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }

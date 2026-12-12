@@ -1,6 +1,15 @@
 <!doctype html>
-<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MAHADEV AI TRADER V58 — Balanced Signal Gate</title>
+<html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MAHADEV AI TRADER</title>
+<meta name="theme-color" content="#050b18">
+<meta name="description" content="MAHADEV AI TRADER - Live Forex candle analysis dashboard">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MAHADEV AI TRADER">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <style>
 :root{--bg:#080d19;--panel:#111b2d;--muted:#9eacc3;--text:#f5f7fb;--line:#2b3b56;--green:#21d19a;--red:#ff6478;--gold:#f6c85f}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#172846 0,#080d19 65%);color:var(--text);font:15px system-ui,Arial,sans-serif}
@@ -138,16 +147,12 @@ body{min-width:0}
 .collapsible-panel>small:last-child{display:block;margin-top:10px;margin-bottom:15px}
 .collapsible-panel .extra-indicators{margin-top:4px}
 @media(max-width:430px){.collapsible-panel>summary{padding:14px;font-size:14px}.collapsible-panel>*:not(summary){margin-left:12px;margin-right:12px}}
-</style>
-<meta name="theme-color" content="#050b18">
-<meta name="description" content="MAHADEV AI TRADER V58 - Live Forex analysis dashboard">
-<link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
-<link rel="apple-touch-icon" href="./icons/icon-192.png">
-</head><body>
-<header class="topbar"><div class="wrap topbar-inner"><div class="brand"><div class="brand-icon">📈</div><div><h1>MAHADEV <span>AI TRADER</span></h1><div class="tag">V58 · LIVE FOREX · ATOMIC SIGNAL + ENTRY</div></div></div><div class="live-pill"><i></i> LIVE FOREX ONLY</div><div class="clockbox">◷ <b id="liveClock">--:--:--</b><small id="liveDate">Market dashboard</small></div><div class="edition">FOREX ▾</div></div></header>
+.install-app{width:auto;margin:0;padding:10px 14px;background:linear-gradient(110deg,#087cff,#0756df);color:#fff;border:1px solid #4c91ff;border-radius:11px;font-weight:900;white-space:nowrap}
+@media(max-width:520px){.install-app{width:100%;max-width:240px}}
+</style></head><body>
+<header class="topbar"><div class="wrap topbar-inner"><div class="brand"><div class="brand-icon">📈</div><div><h1>MAHADEV <span>AI TRADER</span></h1><div class="tag">V58 FAST TEST · 30s REFRESH · LIVE FOREX</div></div></div><div class="live-pill"><i></i> LIVE FOREX ONLY</div><div class="clockbox">◷ <b id="liveClock">--:--:--</b><small id="liveDate">Market dashboard</small></div><div class="edition">FOREX ▾</div><button id="installApp" class="install-app" type="button" hidden>📲 INSTALL APP</button></div></header>
 <main class="wrap">
-<div class="notice"><b>V58 · ATOMIC SIGNAL + ENTRY REFRESH + VERIFIED CANDLE ANALYSIS · LIVE FOREX ONLY:</b> Analysis, indicators, pattern library, confluence, performance और data status अब अलग-अलग expandable boxes में हैं। एक समय में एक box खुलेगा।  यह dashboard Twelve Data के Forex candles पर analysis करता है। OTC data इस version में शामिल नहीं है। V52 में 1–2m के लिए single-candle signals block, fresh-entry gate और immediate-entry timing जोड़ी गई है। Indicators को primary signal scoring से हटाकर secondary reference बनाया गया है। Signal का मुख्य आधार confirmed swing structure, support/resistance reaction, candle patterns, candle body/wick और price-action follow-through है। Live WebSocket ticks अलग से दिखेंगे; signal अभी भी पूरी बंद और ताज़ा REST candles पर ही बनेगा; विरोधी micro-trend या 3-candle momentum में नया CALL/PUT block होगा; data अधूरा, delayed, sideways या परस्पर विरोधी होने पर WAIT रहेगा। यह शैक्षिक analysis tool है, जीत की गारंटी या financial advice नहीं। पहले demo/paper test करें; score वास्तविक win probability नहीं है। Higher-timeframe candle केवल unique और लगातार 1-minute data से बनेगी; missing/duplicate minute पर candle reject होगी। यह कोई trade place नहीं करता।</div>
+<div class="notice"><b>V58 FAST TEST · 30s REFRESH + VERIFIED CANDLE ANALYSIS · LIVE FOREX ONLY:</b> Analysis, indicators, pattern library, confluence, performance और data status अब अलग-अलग expandable boxes में हैं। एक समय में एक box खुलेगा।  यह dashboard Twelve Data के Forex candles पर analysis करता है। OTC data इस version में शामिल नहीं है। V52 में 1–2m के लिए single-candle signals block, fresh-entry gate और immediate-entry timing जोड़ी गई है। Indicators को primary signal scoring से हटाकर secondary reference बनाया गया है। Signal का मुख्य आधार confirmed swing structure, support/resistance reaction, candle patterns, candle body/wick और price-action follow-through है। Live WebSocket ticks अलग से दिखेंगे; signal अभी भी पूरी बंद और ताज़ा REST candles पर ही बनेगा; विरोधी micro-trend या 3-candle momentum में नया CALL/PUT block होगा; data अधूरा, delayed, sideways या परस्पर विरोधी होने पर WAIT रहेगा। यह शैक्षिक analysis tool है, जीत की गारंटी या financial advice नहीं। पहले demo/paper test करें; score वास्तविक win probability नहीं है। Higher-timeframe candle केवल unique और लगातार 1-minute data से बनेगी; missing/duplicate minute पर candle reject होगी। यह कोई trade place नहीं करता।</div>
 <div class="dashboard">
 <section class="card setup" id="controlPanel"><h2>⚙️ MARKET CONTROL</h2>
 <div class="field"><label for="key">Twelve Data API Key</label><input id="key" type="password" placeholder="अपनी API key यहां डालें" autocomplete="off"></div>
@@ -205,17 +210,17 @@ const $=id=>document.getElementById(id);
 try { const savedPair=localStorage.getItem('mdt_pair'); const savedTf=localStorage.getItem('mdt_timeframe'); if(savedPair && [...$('asset').options].some(o=>o.value===savedPair)) $('asset').value=savedPair; if(savedTf && [...$('interval').options].some(o=>o.value===savedTf)) $('interval').value=savedTf; } catch(e) {}
 $('pair').textContent=$('asset').value; $('duration').textContent=$('interval').value+' minute(s) · FIXED';
 let journal=[]; try { const saved=JSON.parse(localStorage.getItem('mdt_signal_journal_v46')||'[]'); journal=Array.isArray(saved)?saved:[]; } catch(e) { journal=[]; }
-// V58: preserve the universal pair engine. A single successful candle response updates BOTH scores and entry/expiry together. If a scheduled poll lands while a request is busy, queue it rather than silently dropping that cycle. Keep the 15s gap to respect the Free Basic API quota.
-const REFRESH_MS=15000, MIN_REQUEST_GAP_MS=15000, REQUEST_TIMEOUT_MS=12000;
+// V58 FAST TEST: preserve the original analysis/scoring engine. Only polling cadence changes. Two REST checks per minute; actual daily quota depends on the user's Twelve Data plan.
+const REFRESH_MS=30000, MIN_REQUEST_GAP_MS=30000, REQUEST_TIMEOUT_MS=12000;
 try {$('key').value=localStorage.getItem('mdt_td_key')||'';} catch(e) {$('key').value='';}
 $('asset').addEventListener('change',()=>{const selected=$('asset').value;try{localStorage.setItem('mdt_pair',selected);}catch(e){} $('pair').textContent=selected;lastTickAt=0;lastTickPrice=null;$('wsTickAt').textContent='—';if($('key').value.trim()) connectPriceStream($('key').value.trim(),selected);setWait('PAIR CHANGED · VERIFYING DATA','Universal Pair Engine अब '+selected+' के लिए provider availability और fresh candle data जाँच रहा है। पुराने pair का data इस्तेमाल नहीं होगा।');$('feed').textContent='Checking selected pair · '+selected;scheduleSelectionRefresh();});
-$('interval').addEventListener('change',()=>{try{localStorage.setItem('mdt_timeframe',$('interval').value);}catch(e){} $('duration').textContent=$('interval').value+' minute(s) · FIXED'; clearTiming(); setWait('TIMEFRAME CHANGED · DATA REFRESH QUEUED','नया fixed timeframe चुना गया है। अगली सुरक्षित 15-second API refresh पर इसका analysis अपने-आप शुरू होगा।'); $('feed').textContent='Timeframe changed · refresh queued'; scheduleSelectionRefresh(); });
+$('interval').addEventListener('change',()=>{try{localStorage.setItem('mdt_timeframe',$('interval').value);}catch(e){} $('duration').textContent=$('interval').value+' minute(s) · FIXED'; clearTiming(); setWait('TIMEFRAME CHANGED · DATA REFRESH QUEUED','नया fixed timeframe चुना गया है। अगली सुरक्षित 30-second API refresh पर इसका analysis अपने-आप शुरू होगा।'); $('feed').textContent='Timeframe changed · refresh queued'; scheduleSelectionRefresh(); });
 function scheduleSelectionRefresh(){
  clearTimeout(selectionRefreshTimer);
  const run=()=>{
   if(requestBusy){selectionRefreshTimer=setTimeout(run,500);return;}
   const remaining=MIN_REQUEST_GAP_MS-(Date.now()-lastRequestAt);
-  if(lastRequestAt&&remaining>0){$('msg').textContent='नया pair/timeframe queued है। API की सुरक्षित 15-second सीमा के कारण लगभग '+Math.ceil(remaining/1000)+' सेकंड बाकी हैं।';selectionRefreshTimer=setTimeout(run,Math.min(remaining,1000));return;}
+  if(lastRequestAt&&remaining>0){$('msg').textContent='नया pair/timeframe queued है। API की सुरक्षित 30-second सीमा के कारण लगभग '+Math.ceil(remaining/1000)+' सेकंड बाकी हैं।';selectionRefreshTimer=setTimeout(run,Math.min(remaining,1000));return;}
   selectionRefreshTimer=null;connect();
  };
  selectionRefreshTimer=setTimeout(run,0);
@@ -695,9 +700,9 @@ async function connect(){
  finally{requestBusy=false;$('connect').disabled=false;if(pendingRefresh&&autoEnabled){pendingRefresh=false;scheduleSelectionRefresh();}else if(!selectionRefreshTimer&&$('feed').textContent==='Selection changed · waiting for fresh request')scheduleSelectionRefresh();}
 }
 function nextAlignedRefreshDelay(){
- // 15-second cadence, phase-shifted to 3 seconds after each wall-clock slot.
- // This places one REST check shortly after every minute candle boundary.
- const now=Date.now(),slot=15000,phase=3000;
+ // 30-second cadence, phase-shifted to 5 seconds after each half-minute slot.
+ // Checks land near :05 and :35; the :05 check targets the newly closed minute candle.
+ const now=Date.now(),slot=30000,phase=5000;
  const next=(Math.floor((now-phase)/slot)+1)*slot+phase;
  return Math.max(250,next-now);
 }
@@ -714,13 +719,14 @@ function scheduleAlignedRefresh(){
 let autoEnabled=false;
 function toggleAuto(){
  if(autoEnabled){autoEnabled=false;pendingRefresh=false;clearTimeout(timer);timer=null;$('auto').textContent='AUTO REFRESH: OFF';$('msg').textContent='Auto refresh बंद है।'}
- else{autoEnabled=true;$('auto').textContent='AUTO REFRESH: ON (15s · queued)';$('msg').textContent='Auto refresh चालू: 15-second safe checks. Busy request के दौरान छूटा check queue होगा, ताकि score और entry एक ही fresh response से update हों। Free-plan limits लागू हैं।';connect();scheduleAlignedRefresh();}
+ else{autoEnabled=true;$('auto').textContent='AUTO REFRESH: ON (30s · queued)';$('msg').textContent='Auto refresh चालू: 30-second safe checks. Busy request के दौरान छूटा check queue होगा, ताकि score और entry एक ही fresh response से update हों। Free-plan limits लागू हैं।';connect();scheduleAlignedRefresh();}
 }
 $('duration').textContent=$('interval').value+' minute(s) · FIXED';
 $('feed').textContent='Live Forex · Twelve Data';$('msg').textContent='LIVE FOREX · Twelve Data API key डालकर Connect करें।';streamStatus('NOT CONNECTED');
 function updateLiveClock(){const d=new Date();$('liveClock').textContent=d.toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour12:false});$('liveDate').textContent=d.toLocaleDateString('en-IN',{timeZone:'Asia/Kolkata',day:'2-digit',month:'short',year:'numeric'});}
 updateLiveClock();setInterval(updateLiveClock,1000);
 </script>
+<script>
 // V47: keep the long analysis dashboard compact; open only the requested panel.
 document.addEventListener('DOMContentLoaded',()=>{
  const panels=[...document.querySelectorAll('details.collapsible-panel')];
@@ -728,37 +734,35 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(panel.open) panels.forEach(other=>{if(other!==panel) other.open=false;});
  }));
 });
-
-<style>
-#pwaInstallBar{position:fixed;z-index:99999;left:12px;right:12px;bottom:12px;max-width:520px;margin:auto;
-display:none;gap:10px;align-items:center;padding:10px 12px;background:#0b1b31;border:1px solid #08d84d;
-border-radius:14px;box-shadow:0 8px 30px #0009;color:#fff;font:13px system-ui}
-#pwaInstallBar button{width:auto;min-width:110px;margin:0;padding:10px 14px;background:#08d84d;color:#06140c}
-#pwaInstallBar span{flex:1}
-</style>
-<div id="pwaInstallBar"><span>📲 MAHADEV AI TRADER को Home Screen पर Install करें</span><button id="pwaInstallBtn">INSTALL APP</button></div>
+</script>
 <script>
-(function(){
- let deferredPrompt=null;
- const bar=document.getElementById('pwaInstallBar');
- const btn=document.getElementById('pwaInstallBtn');
- function standalone(){return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone===true;}
- window.addEventListener('beforeinstallprompt',function(e){
-   e.preventDefault(); deferredPrompt=e;
-   if(!standalone()) bar.style.display='flex';
- });
- btn.addEventListener('click',async function(){
-   if(!deferredPrompt){alert('Chrome के ⋮ मेन्यू में जाकर “Install app” या “Add to Home screen” चुनें।');return;}
-   deferredPrompt.prompt();
-   try{await deferredPrompt.userChoice;}catch(e){}
-   deferredPrompt=null; bar.style.display='none';
- });
- window.addEventListener('appinstalled',function(){bar.style.display='none';});
- if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
-   window.addEventListener('load',function(){
-     navigator.serviceWorker.register('./service-worker.js').catch(function(err){console.warn('PWA service worker:',err);});
-   });
- }
-})();
+// PWA install support. The browser controls whether installation is available.
+let deferredInstallPrompt = null;
+const installButton = document.getElementById('installApp');
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  if (installButton) installButton.hidden = false;
+});
+if (installButton) installButton.addEventListener('click', async () => {
+  if (!deferredInstallPrompt) {
+    alert('Chrome menu (⋮) खोलें और Install app / Add to Home screen चुनें।');
+    return;
+  }
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = null;
+  installButton.hidden = true;
+});
+window.addEventListener('appinstalled', () => {
+  if (installButton) installButton.hidden = true;
+});
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js', { scope: './' }).catch((error) => {
+      console.error('Service worker registration failed:', error);
+    });
+  });
+}
 </script>
 </body></html>
