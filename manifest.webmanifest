@@ -1,26 +1,48 @@
 {
-  "id": "./",
-  "name": "MAHADEV AI TRADER V61.50",
+  "name": "MAHADEV AI TRADER",
   "short_name": "MAHADEV AI",
-  "description": "MAHADEV AI TRADER V61.50 · ABHYUDAY",
-  "start_url": "./",
+  "description": "MAHADEV AI TRADER · LIVE FOREX price-action analysis · V61.50 ABHYUDAY",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#080d19",
-  "theme_color": "#080d19",
+  "background_color": "#050b18",
+  "theme_color": "#050b18",
+  "lang": "hi",
+  "dir": "ltr",
+  "categories": ["finance", "productivity"],
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
-  ]
+  ],
+  "screenshots": [],
+  "prefer_related_applications": false
 }

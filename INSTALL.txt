@@ -1,0 +1,46 @@
+MAHADEV AI TRADER V61.50 — Chrome में Install (PWA) कैसे करें
+=============================================================
+
+यह folder एक complete Progressive Web App (PWA) है।
+
+आवश्यक फाइलें:
+  index.html              → मुख्य app
+  manifest.webmanifest    → Chrome install prompt के लिए
+  sw.js                   → Service Worker (offline shell + cache)
+  icons/                  → 192 / 512 / 180 PNG + SVG icons
+
+-------------------------------------------------------------
+तरीका 1: Localhost पर (सबसे आसान)
+-------------------------------------------------------------
+1. इस पूरे folder को कहीं extract/copy करें।
+2. Terminal / Command Prompt खोलें और उसी folder में जाएँ।
+3. एक local server चलाएँ:
+
+   Python:
+     python -m http.server 8080
+
+   या Node:
+     npx serve -p 8080
+
+4. Chrome में खोलें:
+     http://localhost:8080
+
+5. Address bar के दाएँ ओर "Install" / ⊕ icon दिखेगा।
+   या Menu (⋮) → "Install MAHADEV AI…" / "Save and share" → Install app
+
+-------------------------------------------------------------
+तरीका 2: Internet पर Host करें (HTTPS जरूरी)
+-------------------------------------------------------------
+- GitHub Pages, Netlify, Vercel, Cloudflare Pages आदि पर पूरा folder upload करें।
+- HTTPS URL पर खोलें।
+- Chrome में Install prompt आएगा।
+
+-------------------------------------------------------------
+महत्वपूर्ण नोट
+-------------------------------------------------------------
+• file:// से सीधे HTML खोलने पर Install काम नहीं करेगा।
+• API key browser में localStorage में save होती है।
+• Live data Twelve Data से आती है — offline में सिर्फ UI shell cache होता है।
+• Install के बाद app standalone window में खुलेगी (browser tabs के बिना)।
+
+Har Har Mahadev 🔱

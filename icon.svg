@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="24" fill="#080d19"/><rect x="3" y="3" width="122" height="122" rx="21" fill="none" stroke="#e2b84f" stroke-width="4"/><g fill="none" stroke="#f6c85f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M64 112V24M64 60C43 60 29 46 29 27M64 60C85 60 99 46 99 27M29 27V12M99 27V12M64 24V8M29 27L17 15M99 27l12-12"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MAHADEV AI TRADER">
+  <rect width="512" height="512" rx="96" fill="#050b18"/>
+  <circle cx="256" cy="256" r="200" fill="#0b1530" stroke="#08d84b" stroke-width="8"/>
+  <rect x="220" y="200" width="72" height="140" rx="8" fill="#11ee56"/>
+  <rect x="248" y="140" width="16" height="60" fill="#11ee56"/>
+  <rect x="248" y="340" width="16" height="50" fill="#11ee56"/>
+  <polygon points="256,100 220,155 292,155" fill="#ffd32a"/>
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#ffd32a" stroke-width="6" opacity="0.7"/>
+</svg>
