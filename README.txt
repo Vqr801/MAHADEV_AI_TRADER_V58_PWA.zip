@@ -1,13 +1,9 @@
-MAHADEV AI TRADER V61.5 - GitHub Pages upload
+MAHADEV AI TRADER V61.50 — Chrome/PWA package
 
-Upload ALL files in this ZIP to the ROOT of your GitHub repository:
-- index.html
-- app.html
-- manifest.webmanifest
-- sw.js
-- icon-192.png
-- icon-512.png
+1. Upload ALL files and folders in this ZIP to the root of a GitHub Pages repository.
+2. Keep index.html, manifest.webmanifest, service-worker.js, and the icons folder together.
+3. Open the HTTPS GitHub Pages URL in Chrome.
+4. Use Chrome menu > Install app (or Add to Home screen, depending on Chrome/device).
 
-The original uploaded trading HTML is preserved byte-for-byte as app.html.
-index.html is the PWA launch wrapper. Keep all files together in the repository root.
-After upload, open the GitHub Pages HTTPS URL in Chrome and choose Install app / Add to Home screen.
+The original uploaded HTML content is preserved byte-for-byte as index.html.
+PWA support files are added separately. Installation requires HTTPS hosting (GitHub Pages provides HTTPS).

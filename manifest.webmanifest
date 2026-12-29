@@ -1,23 +1,23 @@
 {
   "id": "./",
-  "name": "MAHADEV AI TRADER V61.5",
+  "name": "MAHADEV AI TRADER V61.50",
   "short_name": "MAHADEV AI",
-  "description": "MAHADEV AI TRADER V61.5 - Live Forex dashboard",
+  "description": "MAHADEV AI TRADER V61.50 · ABHYUDAY",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#080d19",
-  "theme_color": "#080d19",
+  "orientation": "any",
+  "background_color": "#0b0e11",
+  "theme_color": "#0b0e11",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "./icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "./icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
